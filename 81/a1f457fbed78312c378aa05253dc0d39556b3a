@@ -1,0 +1,19 @@
+hadoop-hdfs-project/hadoop-hdfs/src/main/java/org/apache/hadoop/hdfs/tools/offlineImageViewer/FileDistributionCalculator.java
+  s_d51a2b00521d2f::t_0e1b22f2238b1b 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "81a1f457fbed78312c378aa05253dc0d39556b3a",
+  "prompts": {},
+  "sessions": {
+    "s_d51a2b00521d2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8db0c3e7-60c2-485e-aaf3-d0d81202bf77",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "yongqian <yongqian@trip.com>"
+    }
+  }
+}
